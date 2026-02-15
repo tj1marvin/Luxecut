@@ -1,0 +1,7 @@
+{
+  "name": "LuxeCut - AI Hair Salon & Scheduling",
+  "description": "A premium haircut scheduling platform featuring an AI-powered personal stylist to help you choose the perfect look.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
